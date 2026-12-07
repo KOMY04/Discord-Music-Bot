@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+v/
+
+# Environment variables & logs
+.env
+*.log
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
